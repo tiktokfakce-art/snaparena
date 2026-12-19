@@ -1,0 +1,26 @@
+SNAPARENA — MISE À JOUR BATTLES COLLECTIFS
+
+Cette version est basée sur SNAPARENA-live-duels-leaderboard-update.zip.
+
+CONSERVÉ :
+- comptes et profils ;
+- challenges et participations photo ;
+- modération des photos ;
+- duels individuels entre deux photos ;
+- votes et résultats des duels ;
+- classement existant ;
+- administration et gestion des administrateurs ;
+- configuration Supabase et Cloudinary via .env.local (à conserver).
+
+AJOUTÉ :
+- onglet public « Battles » ;
+- création d'un battle collectif depuis l'administration ;
+- sélection multiple de photos approuvées ;
+- tableau à élimination directe pour un nombre variable de participants ;
+- exemptions automatiques pour les places libres ;
+- votes par e-mail vérifié, un vote par adresse et par confrontation ;
+- publication administrative du gagnant et qualification au tour suivant ;
+- désignation du champion après la finale.
+
+INSTALLATION : lire BATTLES-INSTALLATION.txt.
+Migration SQL : supabase/battle-tournaments-migration.sql.

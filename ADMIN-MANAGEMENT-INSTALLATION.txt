@@ -1,0 +1,9 @@
+SNAPARENA — GESTION DES ADMINISTRATEURS
+
+La migration de gestion des administrateurs a déjà été exécutée dans Supabase et les fonctions list_snaparena_admins() et set_snaparena_admin(text, boolean) ont été vérifiées.
+
+Pour cette mise à jour, ne relancez pas cette migration si elle a déjà été exécutée avec succès.
+
+Le fondateur peut ajouter une adresse e-mail correspondant à un compte SNAPARENA déjà créé. La personne doit d'abord s'inscrire et confirmer son adresse e-mail. Le fondateur peut ensuite lui attribuer le rôle administrateur depuis le panneau.
+
+Le rôle founder est protégé et ne peut pas être retiré depuis cette interface.

@@ -1,0 +1,29 @@
+SNAPARENA — INSTALLATION DES BATTLES COLLECTIFS
+
+IMPORTANT
+Cette mise à jour AJOUTE les battles collectifs. Elle conserve les duels individuels existants.
+Ne supprime pas ton fichier .env.local et ne réinitialise pas ton projet Supabase.
+
+1. Dans Supabase, ouvre SQL Editor > New query.
+2. Ouvre le fichier supabase/battle-tournaments-migration.sql de cette archive.
+3. Copie tout son contenu dans SQL Editor puis clique sur Run.
+4. Attends le message Success.
+5. Remplace les fichiers du projet par ceux de cette archive en conservant .env.local.
+6. Dans Termux :
+   cd ~/SNAPARENA
+   npm install
+   npm run dev -- --host 0.0.0.0
+7. Ouvre http://127.0.0.1:5173 puis connecte-toi avec le compte fondateur.
+8. Dans Administration, sélectionne plusieurs photos validées et crée un battle.
+9. Dans l'onglet Battles, vérifie le tableau. Après les votes, l'administration publie le gagnant de chaque confrontation pour le qualifier au tour suivant.
+
+RÈGLES
+- Les duels individuels restent disponibles dans l'onglet Duels.
+- Les battles collectifs sont indépendants des duels.
+- Le nombre de photos participantes est variable (minimum 2).
+- Les places libres sont gérées par des exemptions automatiques.
+- Le public vote après vérification de son adresse e-mail ; un vote par adresse et par confrontation.
+- L'administration confirme le gagnant de chaque match ; la qualification suivante est automatique.
+
+MIGRATION SQL À EXÉCUTER UNE SEULE FOIS.
+Ne relance pas les migrations précédentes déjà appliquées.

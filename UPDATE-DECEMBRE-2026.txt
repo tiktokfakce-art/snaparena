@@ -1,0 +1,35 @@
+SNAPARENA — MISE À JOUR DUELS & CLASSEMENT
+
+Cette version remplace les anciennes données fictives des pages Duels et Classement par les données Supabase.
+
+NOUVEAUTÉS
+- Les duels sont chargés depuis public.duels avec les photos et les profils des participants.
+- Les compteurs proviennent de la vue public.snaparena_duel_vote_counts.
+- Le classement provient de public.snaparena_leaderboard et compte les victoires publiées.
+- L'administration peut créer un duel avec deux participations approuvées.
+- L'administration peut publier le gagnant avec la fonction sécurisée set_snaparena_duel_result.
+- Les votes sont refusés pour les duels qui ne sont plus ouverts.
+- Le fichier SQL de gestion des administrateurs ne lance plus une vérification qui échoue dans SQL Editor sans session utilisateur.
+
+À CONSERVER
+- Ne remplacez pas votre fichier .env.local.
+- Ne supprimez pas vos données Supabase.
+- La migration duel-results-migration.sql est déjà installée dans votre base et a été vérifiée.
+
+ACTION SQL POUR CETTE VERSION
+- Exécutez une seule fois supabase/duel-admin-create-policy.sql.
+
+LIMITES CONNUES
+- Les compteurs se rechargent au chargement et après un vote confirmé ; l'abonnement temps réel n'est pas encore activé.
+- Le vote sans mot de passe repose sur un lien OTP envoyé par e-mail. Supabase crée/associe une identité Auth technique pour valider l'adresse.
+- La compilation Vite complète n'a pas pu être exécutée dans l'environnement de préparation, car les dépendances npm n'étaient pas disponibles hors ligne. La syntaxe JSX a été contrôlée séparément sans diagnostic.
+
+
+NOUVEAUTÉ — BATTLES COLLECTIFS
+- Le système de duels individuels est conservé.
+- Un nouvel onglet « Battles » affiche les tournois à élimination directe.
+- Les administrateurs peuvent sélectionner plusieurs photos validées et créer un tableau de tournoi avec nombre de participants variable.
+- Les confrontations, tours et exemptions sont préparés par la base de données.
+- Les visiteurs peuvent voter après vérification de leur adresse e-mail ; un vote par adresse et par confrontation.
+- L'administration publie le gagnant de chaque match pour le qualifier au tour suivant.
+- Migration à exécuter une seule fois : supabase/battle-tournaments-migration.sql.

@@ -1,0 +1,13 @@
+SNAPARENA — INSTALLATION DU PANNEAU D'ADMINISTRATION
+
+1. Dans Supabase, ouvre SQL Editor > New query.
+2. Ouvre le fichier supabase/admin-migration.sql.
+3. Remplace VOTRE_EMAIL_DE_CONNEXION par l'adresse e-mail exacte de ton compte SNAPARENA (garde les apostrophes).
+4. Colle tout le SQL dans l'éditeur Supabase et clique Run.
+5. La dernière requête doit afficher ton profil avec role = founder.
+6. Sur le téléphone, dans Termux, depuis le dossier SNAPARENA, relance :
+   npm run dev -- --host 0.0.0.0
+7. Actualise le site. Connecte-toi avec le compte fondateur. Le lien Administration apparaît dans le menu.
+
+La mise à jour ne contient pas .env.local et ne remplace pas ta configuration Supabase.
+Ne partage jamais ta clé Supabase service_role.

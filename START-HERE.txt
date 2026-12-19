@@ -1,0 +1,11 @@
+SNAPARENA — DÉMARRAGE RAPIDE
+
+1) Décompresse ce ZIP.
+2) Ouvre le dossier SNAPARENA dans VSCodroid.
+3) Ouvre Termux et place-toi dans le dossier extrait.
+4) Exécute : npm install
+5) Puis : npm run dev -- --host 0.0.0.0
+6) Ouvre Chrome : http://127.0.0.1:5173
+
+Avant d'utiliser inscription, vote réel et publication : configure Supabase et Cloudinary en suivant CONFIGURATION.md et README.md.
+Ne partage jamais ton fichier .env.local ni une clé secrète.

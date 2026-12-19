@@ -1,0 +1,23 @@
+SNAPARENA — INSTALLATION DU PANNEAU ADMINISTRATEUR
+
+IMPORTANT : conserve ton fichier .env.local. Il contient la connexion Supabase de ton projet et ne doit jamais être partagé.
+
+ÉTAPE 1 — Installer la sécurité
+1. Ouvre Supabase > SQL Editor > New query.
+2. Ouvre le fichier supabase/admin-setup.sql dans le dossier SNAPARENA.
+3. Copie tout son contenu dans SQL Editor et clique RUN.
+
+ÉTAPE 2 — Attribuer le rôle fondateur
+1. Crée ton compte SNAPARENA si ce n'est pas déjà fait et confirme l'adresse e-mail.
+2. Dans supabase/admin-setup.sql, trouve la requête commentée « ATTRIBUER LE RÔLE FONDATEUR ».
+3. Copie la requête, remplace TON-EMAIL-ICI par l'adresse exacte de ton compte, retire les commentaires SQL au début des lignes, puis exécute-la dans SQL Editor.
+
+ÉTAPE 3 — Ouvrir le panneau
+1. Déconnecte-toi de SNAPARENA puis reconnecte-toi.
+2. Le menu Administration apparaît uniquement pour le compte fondateur autorisé.
+3. Ouvre Administration pour gérer les challenges, participations, membres et duels.
+
+SÉCURITÉ
+- Ne partage jamais ta clé Supabase secrète/service_role.
+- Le panneau n'est pas activé pour les autres membres.
+- Les règles RLS Supabase contrôlent les opérations d'administration côté base de données.

@@ -1,0 +1,28 @@
+SNAPARENA — DUELS ET CLASSEMENT CONNECTÉS À SUPABASE
+
+IMPORTANT :
+- La migration supabase/duel-results-migration.sql a déjà été exécutée et vérifiée dans votre projet.
+- Ne supprimez aucune table ni aucune donnée existante.
+
+À FAIRE POUR CETTE VERSION :
+1. Sauvegardez le dossier SNAPARENA actuel.
+2. Décompressez la nouvelle archive dans le dossier parent et remplacez les fichiers du projet.
+3. CONSERVEZ votre fichier .env.local : il contient la connexion Supabase et Cloudinary. L'archive ne le remplace pas.
+4. Dans Supabase > SQL Editor > New query, ouvrez et exécutez UNE FOIS le fichier :
+   supabase/duel-admin-create-policy.sql
+   Il autorise le fondateur et les admins à créer des duels depuis le site. La publication des résultats reste contrôlée par la fonction SQL déjà installée.
+5. Dans Termux, ouvrez le dossier du projet :
+   cd ~/SNAPARENA
+6. Installez/actualisez les dépendances :
+   npm install
+7. Démarrez le site :
+   npm run dev -- --host 0.0.0.0
+8. Ouvrez http://127.0.0.1:5173 dans Chrome et connectez-vous avec le compte fondateur.
+
+UTILISATION :
+- Administration > Modération des photos : validez au moins deux participations.
+- Administration > Créer un duel : choisissez deux photos validées et publiez le duel.
+- Après le vote/duel, Administration > Résultats des duels : choisissez le gagnant.
+- Les pages Duels et Classement affichent les données de Supabase. Le classement compte les victoires publiées.
+
+Ne partagez jamais .env.local ni une clé service_role.

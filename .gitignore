@@ -1,0 +1,17 @@
+node_modules
+dist
+.env
+.env.local
+.DS_Store
+
+# Sauvegardes locales
+*.backup*
+*.bak
+*.old
+
+# Fichiers temporaires
+*.log
+.DS_Store
+
+# Toutes les sauvegardes
+*backup*
